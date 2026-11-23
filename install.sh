@@ -94,15 +94,3 @@ zsh -ic uggo
 curl -fsSL https://claude.ai/install.sh | bash
 # copilot
 curl -fsSL https://gh.io/copilot-install | bash
-
-# Plugins:
-claude plugin install skill-creator@claude-plugins-official
-claude plugin install frontend-design@claude-plugins-official
-# https://github.com/vladikk/modularity
-claude plugin marketplace add vladikk/modularity
-claude plugin install modularity@vladikk-modularity
-# https://github.com/cassiobotaro/skills
-claude plugin marketplace add cassiobotaro/skills
-for plugin in adr structurizr mermaid-sequence design-doc unslop code-comments explain technical-writing; do
-    claude plugin install "$plugin@cassiobotaro-skills"
-done
