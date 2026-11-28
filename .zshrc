@@ -136,7 +136,7 @@ function structurizr() {
         "${STRUCTURIZR_IMAGE:-structurizr/structurizr}" "$@"
 }
 alias c4_local='structurizr local'
-alias c4_validate='structurizr validate -workspace workspace.json'
+alias c4_validate='structurizr validate -workspace workspace.dsl'
 alias c4_play='structurizr playground'
 
 # c4_export <formato> [opções extras], ex: c4_export png -mode dark
